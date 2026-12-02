@@ -1,6 +1,6 @@
 # Hi, I'm Jethro Bharata 👋
 
-**Informatics graduate (Universitas Gunadarma)** based in Indonesia, interested in **backend development, automation, and algorithmic trading systems**.
+**Informatics graduate ** based in Indonesia, interested in **backend development, automation, and algorithmic trading systems**.
 
 I like building systems that measure things honestly. My undergraduate research implemented a triangular arbitrage bot for Binance — and concluded, with data, why the apparent opportunities mostly vanish once fees, spread, and slippage are accounted for.
 
