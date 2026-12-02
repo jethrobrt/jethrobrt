@@ -2,7 +2,7 @@
 
 Informatics graduate based in Indonesia, interested in **backend development, automation, and algorithmic trading systems**.
 
-I like building systems that measure things honestly. My undergraduate research implemented a triangular arbitrage bot for Binance — and concluded, with data, why the apparent opportunities mostly vanish once fees, spread, and slippage are accounted for.
+I'm an informatics graduate who enjoys building software that solves practical problems, from backend systems and automation tools to data-driven applications. I care about understanding how things work under the hood, and about testing ideas against real data before trusting them.
 
 ## Featured projects
 
@@ -13,7 +13,7 @@ An async Python + FastAPI framework that scans Binance Testnet order books for t
 A zero-dependency Python tool that audits your own home network: discovers devices (ping sweep + ARP cache), scans a curated security port list, fingerprints hardware vendors and service banners, and turns the result into severity-rated findings with concrete advice. Tested on a real home LAN.
 
 **3. [swim-data-analysis](https://github.com/jethrobrt/swim-data-analysis)**
-A Python tool that parses raw pool-swimming FIT files from sports watches, detects length-detection artifacts (phantom and merged lengths) that inflate the recorded distance, and reports corrected distance and pace — built and validated on real Suunto exports.
+A Python tool that parses raw pool-swimming FIT files from sports watches, detects length-detection artifacts (phantom and merged lengths) that inflate the recorded distance, and reports corrected distance and pace, built and validated on real Suunto exports.
 
 ## Tech I work with
 
