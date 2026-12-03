@@ -1,7 +1,5 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Jethro Bharata"/>
-
 <img src="https://skillicons.dev/icons?i=python,fastapi,js,html,css,git,github,vscode,windows,linux" alt="Tech stack"/>
 
 <br/>
