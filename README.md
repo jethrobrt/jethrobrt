@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Jethro%20Bharata&fontSize=55&animation=fadeIn&fontAlignY=35&desc=Informatics%20Graduate%20%7C%20Backend%20%26%20Automation%20%7C%20Python%20Developer&descAlignY=56&descSize=16" width="100%"/>
+<img src="assets/banner.svg" width="100%" alt="Jethro Bharata"/>
 
 <img src="https://skillicons.dev/icons?i=python,fastapi,js,html,css,git,github,vscode,windows,linux" alt="Tech stack"/>
 
